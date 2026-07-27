@@ -29,7 +29,7 @@ cd <repo>
 
 **开发要求**
 
-- **Java 25**，Gradle 8.x + NeoGradle
+- **Java 25**，Gradle 9.6.1 + NeoGradle
 - 代码风格：Google Java Style，Spotless 自动检查
 - 提交前运行：`./gradlew test && ./gradlew spotlessCheck`
 - 目标平台：NeoForge，Minecraft 26.1.2
